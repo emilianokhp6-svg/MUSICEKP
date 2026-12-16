@@ -1,0 +1,8 @@
+COMO OBTENER EL APK (sin instalar nada)
+1. Crea una cuenta gratis en github.com y crea un repositorio nuevo (privado o publico).
+2. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github) al repositorio.
+   Lo mas facil: desde una computadora, GitHub Desktop o arrastrar archivos en "Add file > Upload files".
+3. Ve a la pestana "Actions". El build "Build APK" arranca solo (tarda 5-8 min).
+4. Cuando termine en verde, entra al build y descarga "MusicFlow-apk" (abajo, en Artifacts).
+5. Descomprime el zip, pasa app-debug.apk al celular e instalalo (permite "instalar apps de origen desconocido").
+Si el build sale en rojo, copia el error y mandamelo.

@@ -1,0 +1,6 @@
+{
+  "appId": "com.musicflow.app",
+  "appName": "MusicFlow",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
